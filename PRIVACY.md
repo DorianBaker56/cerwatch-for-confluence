@@ -1,6 +1,6 @@
 # CERwatch for Confluence: privacy notice
 
-Last updated: 2 December 2026
+Last updated: 6 December 2026
 
 CERwatch for Confluence is an app for Confluence Cloud. It checks the sources (DOIs) cited on a Confluence page against Crossref and shows whether any have been retracted, corrected or flagged. It is a checking aid, not regulatory or legal advice: you decide what to do with its results.
 
@@ -24,7 +24,7 @@ Each request holds the DOI, the app's name and, when one is set, CERwatch's own 
 
 ## Answers through Rovo and AI tools
 
-When you ask CERwatch something through Rovo, or through an AI tool connected to Atlassian's MCP server, its answer includes page content: the page title, section names, the sentences that cite each source, source details and DOIs, and the state and times of claim links. Rovo is part of Atlassian, so a Rovo answer stays with Atlassian. An answer through Atlassian's MCP server goes to the AI tool you connected, under that tool's own terms.
+When you ask CERwatch something through Rovo, or through an AI tool connected to Atlassian's MCP server, its answer includes page content: the page title, section names, the sentences that cite each source, source details and DOIs, the reference entry of any DOI that may not match, and the state and times of claim links. Rovo is part of Atlassian, so a Rovo answer stays with Atlassian. An answer through Atlassian's MCP server goes to the AI tool you connected, under that tool's own terms.
 
 ## What the app stores
 
